@@ -13,13 +13,13 @@ importers:
         version: 0.5.0
       '@restackio/ai':
         specifier: ^0.0.85
-        version: 0.0.85
+        version: 0.0.85(esbuild@0.23.1)
       '@temporalio/workflow':
         specifier: ^1.11.2
         version: 1.11.3
       axios:
         specifier: ^1.7.7
-        version: 1.7.7
+        version: 1.7.7(debug@4.3.7(supports-color@8.1.1))
       dotenv:
         specifier: ^16.4.5
         version: 16.4.5
@@ -31,10 +31,10 @@ importers:
         version: 0.6.3
       jsdom:
         specifier: ^25.0.1
-        version: 25.0.1
+        version: 25.0.1(supports-color@8.1.1)
       openai:
         specifier: ^4.73.0
-        version: 4.73.0(zod@3.23.8)
+        version: 4.73.0(zod@4.6.7)
       tsx:
         specifier: ^4.19.2
         version: 4.19.2
@@ -42,11 +42,11 @@ importers:
         specifier: ^0.6.2
         version: 0.6.2
       zod:
-        specifier: ^3.23.8
-        version: 3.23.8
+        specifier: ^4.6.6
+        version: 4.6.7
       zod-to-json-schema:
         specifier: ^3.23.5
-        version: 3.23.5(zod@3.23.8)
+        version: 3.23.5(zod@4.6.7)
     devDependencies:
       '@types/express':
         specifier: ^5.0.0
@@ -541,6 +541,11 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
+  acorn@8.19.0:
+    resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
   agent-base@7.1.1:
     resolution: {integrity: sha512-H0TSyFNDMomMNJQBn8wFV5YC/2eJ+VXECwOadZJT554xP6cODZHPX3H9QMQECxvrgiSOP1pHjy1sMWQVYJOUOA==}
     engines: {node: '>= 14'}
@@ -617,8 +622,8 @@ packages:
   create-require@1.1.1:
     resolution: {integrity: sha512-dcKFX3jn0MpIaXjisoRvexIJVEKzaq7z2rZKxf+MSr9TkdmHmsU4m2lcLojrj/FHl8mk5VxMmYA+ftRkP/3oKQ==}
 
-  cross-spawn@7.0.5:
-    resolution: {integrity: sha512-ZVJrKKYunU38/76t0RMOulHOnUcbU9GbpWKAOZ0mhjr7CX6FVrH+4FrAapSOekrgFQ3f/8gwMEuIft0aKq6Hug==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   cssstyle@4.1.0:
@@ -1022,8 +1027,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.36.0:
-    resolution: {integrity: sha512-IYV9eNMuFAV4THUspIRXkLakHnV6XO7FEdtKjf/mDyrnqUg9LnlOn6/RwRvM9SZjR4GUq8Nk8zj67FzVARr74w==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1219,8 +1224,8 @@ packages:
     peerDependencies:
       zod: ^3.23.3
 
-  zod@3.23.8:
-    resolution: {integrity: sha512-XBx9AXhXktjUqnepgTiE5flcKIYWi/rme0Eaj+5Y0lftuGBq+jyRu/md4WnuxqgP1ubdpNCsYEYPxrzVHD8d6g==}
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
 
@@ -1382,11 +1387,11 @@ snapshots:
 
   '@protobufjs/utf8@1.1.0': {}
 
-  '@restackio/ai@0.0.85':
+  '@restackio/ai@0.0.85(esbuild@0.23.1)':
     dependencies:
       '@temporalio/activity': 1.11.3
       '@temporalio/client': 1.11.3
-      '@temporalio/worker': 1.11.3
+      '@temporalio/worker': 1.11.3(esbuild@0.23.1)
       '@temporalio/workflow': 1.11.3
     transitivePeerDependencies:
       - '@swc/helpers'
@@ -1479,7 +1484,7 @@ snapshots:
       long: 5.2.3
       protobufjs: 7.4.0
 
-  '@temporalio/worker@1.11.3':
+  '@temporalio/worker@1.11.3(esbuild@0.23.1)':
     dependencies:
       '@swc/core': 1.7.40
       '@temporalio/activity': 1.11.3
@@ -1493,11 +1498,11 @@ snapshots:
       memfs: 4.14.0
       rxjs: 7.8.1
       source-map: 0.7.4
-      source-map-loader: 4.0.2(webpack@5.95.0(@swc/core@1.7.40))
+      source-map-loader: 4.0.2(webpack@5.95.0(@swc/core@1.7.40)(esbuild@0.23.1))
       supports-color: 8.1.1
-      swc-loader: 0.2.6(@swc/core@1.7.40)(webpack@5.95.0(@swc/core@1.7.40))
+      swc-loader: 0.2.6(@swc/core@1.7.40)(webpack@5.95.0(@swc/core@1.7.40)(esbuild@0.23.1))
       unionfs: 4.5.4
-      webpack: 5.95.0(@swc/core@1.7.40)
+      webpack: 5.95.0(@swc/core@1.7.40)(esbuild@0.23.1)
     transitivePeerDependencies:
       - '@swc/helpers'
       - esbuild
@@ -1682,9 +1687,11 @@ snapshots:
 
   acorn@8.13.0: {}
 
-  agent-base@7.1.1:
+  acorn@8.19.0: {}
+
+  agent-base@7.1.1(supports-color@8.1.1):
     dependencies:
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -1715,9 +1722,9 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@1.7.7:
+  axios@1.7.7(debug@4.3.7(supports-color@8.1.1)):
     dependencies:
-      follow-redirects: 1.15.9
+      follow-redirects: 1.15.9(debug@4.3.7(supports-color@8.1.1))
       form-data: 4.0.1
       proxy-from-env: 1.1.0
     transitivePeerDependencies:
@@ -1758,7 +1765,7 @@ snapshots:
 
   create-require@1.1.1: {}
 
-  cross-spawn@7.0.5:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -1773,9 +1780,11 @@ snapshots:
       whatwg-mimetype: 4.0.0
       whatwg-url: 14.0.0
 
-  debug@4.3.7:
+  debug@4.3.7(supports-color@8.1.1):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 8.1.1
 
   decimal.js@10.4.3: {}
 
@@ -1785,7 +1794,7 @@ snapshots:
 
   dotenv-cli@7.4.2:
     dependencies:
-      cross-spawn: 7.0.5
+      cross-spawn: 7.1.2
       dotenv: 16.4.5
       dotenv-expand: 10.0.0
       minimist: 1.2.8
@@ -1857,7 +1866,9 @@ snapshots:
 
   fast-json-stable-stringify@2.1.0: {}
 
-  follow-redirects@1.15.9: {}
+  follow-redirects@1.15.9(debug@4.3.7(supports-color@8.1.1)):
+    optionalDependencies:
+      debug: 4.3.7(supports-color@8.1.1)
 
   form-data-encoder@1.7.2: {}
 
@@ -1895,17 +1906,17 @@ snapshots:
     dependencies:
       whatwg-encoding: 3.1.1
 
-  http-proxy-agent@7.0.2:
+  http-proxy-agent@7.0.2(supports-color@8.1.1):
     dependencies:
-      agent-base: 7.1.1
-      debug: 4.3.7
+      agent-base: 7.1.1(supports-color@8.1.1)
+      debug: 4.3.7(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@7.0.5:
+  https-proxy-agent@7.0.5(supports-color@8.1.1):
     dependencies:
-      agent-base: 7.1.1
-      debug: 4.3.7
+      agent-base: 7.1.1(supports-color@8.1.1)
+      debug: 4.3.7(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -1933,15 +1944,15 @@ snapshots:
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
-  jsdom@25.0.1:
+  jsdom@25.0.1(supports-color@8.1.1):
     dependencies:
       cssstyle: 4.1.0
       data-urls: 5.0.0
       decimal.js: 10.4.3
       form-data: 4.0.1
       html-encoding-sniffer: 4.0.0
-      http-proxy-agent: 7.0.2
-      https-proxy-agent: 7.0.5
+      http-proxy-agent: 7.0.2(supports-color@8.1.1)
+      https-proxy-agent: 7.0.5(supports-color@8.1.1)
       is-potential-custom-element-name: 1.0.1
       nwsapi: 2.2.13
       parse5: 7.2.1
@@ -2006,7 +2017,7 @@ snapshots:
 
   nwsapi@2.2.13: {}
 
-  openai@4.73.0(zod@3.23.8):
+  openai@4.73.0(zod@4.6.7):
     dependencies:
       '@types/node': 18.19.64
       '@types/node-fetch': 2.6.12
@@ -2016,7 +2027,7 @@ snapshots:
       formdata-node: 4.4.1
       node-fetch: 2.7.0
     optionalDependencies:
-      zod: 3.23.8
+      zod: 4.6.7
     transitivePeerDependencies:
       - encoding
 
@@ -2093,11 +2104,11 @@ snapshots:
 
   source-map-js@1.2.1: {}
 
-  source-map-loader@4.0.2(webpack@5.95.0(@swc/core@1.7.40)):
+  source-map-loader@4.0.2(webpack@5.95.0(@swc/core@1.7.40)(esbuild@0.23.1)):
     dependencies:
       iconv-lite: 0.6.3
       source-map-js: 1.2.1
-      webpack: 5.95.0(@swc/core@1.7.40)
+      webpack: 5.95.0(@swc/core@1.7.40)(esbuild@0.23.1)
 
   source-map-support@0.5.21:
     dependencies:
@@ -2122,31 +2133,32 @@ snapshots:
     dependencies:
       has-flag: 4.0.0
 
-  swc-loader@0.2.6(@swc/core@1.7.40)(webpack@5.95.0(@swc/core@1.7.40)):
+  swc-loader@0.2.6(@swc/core@1.7.40)(webpack@5.95.0(@swc/core@1.7.40)(esbuild@0.23.1)):
     dependencies:
       '@swc/core': 1.7.40
       '@swc/counter': 0.1.3
-      webpack: 5.95.0(@swc/core@1.7.40)
+      webpack: 5.95.0(@swc/core@1.7.40)(esbuild@0.23.1)
 
   symbol-tree@3.2.4: {}
 
   tapable@2.2.1: {}
 
-  terser-webpack-plugin@5.3.10(@swc/core@1.7.40)(webpack@5.95.0(@swc/core@1.7.40)):
+  terser-webpack-plugin@5.3.10(@swc/core@1.7.40)(esbuild@0.23.1)(webpack@5.95.0(@swc/core@1.7.40)(esbuild@0.23.1)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.25
       jest-worker: 27.5.1
       schema-utils: 3.3.0
       serialize-javascript: 6.0.2
-      terser: 5.36.0
-      webpack: 5.95.0(@swc/core@1.7.40)
+      terser: 5.51.4
+      webpack: 5.95.0(@swc/core@1.7.40)(esbuild@0.23.1)
     optionalDependencies:
       '@swc/core': 1.7.40
+      esbuild: 0.23.1
 
-  terser@5.36.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.6
-      acorn: 8.13.0
+      acorn: 8.19.0
       commander: 2.20.3
       source-map-support: 0.5.21
 
@@ -2244,7 +2256,7 @@ snapshots:
 
   webpack-sources@3.2.3: {}
 
-  webpack@5.95.0(@swc/core@1.7.40):
+  webpack@5.95.0(@swc/core@1.7.40)(esbuild@0.23.1):
     dependencies:
       '@types/estree': 1.0.6
       '@webassemblyjs/ast': 1.12.1
@@ -2266,7 +2278,7 @@ snapshots:
       neo-async: 2.6.2
       schema-utils: 3.3.0
       tapable: 2.2.1
-      terser-webpack-plugin: 5.3.10(@swc/core@1.7.40)(webpack@5.95.0(@swc/core@1.7.40))
+      terser-webpack-plugin: 5.3.10(@swc/core@1.7.40)(esbuild@0.23.1)(webpack@5.95.0(@swc/core@1.7.40)(esbuild@0.23.1))
       watchpack: 2.4.2
       webpack-sources: 3.2.3
     transitivePeerDependencies:
@@ -2333,8 +2345,8 @@ snapshots:
 
   yn@3.1.1: {}
 
-  zod-to-json-schema@3.23.5(zod@3.23.8):
+  zod-to-json-schema@3.23.5(zod@4.6.7):
     dependencies:
-      zod: 3.23.8
+      zod: 4.6.7
 
-  zod@3.23.8: {}
+  zod@4.6.7: {}
